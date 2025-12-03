@@ -145,7 +145,7 @@ ACCESS_TOKEN_SECRET=yourJWTSecret
 node index.js
 ```
 
-Runs on: `http://localhost:3000`
+Runs on: `https://server-pi-tan.vercel.app`
 
 ---
 
